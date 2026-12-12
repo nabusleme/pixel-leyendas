@@ -102,8 +102,9 @@ jobs:
         if: success() && github.event_name == 'schedule' && steps.revisar.outputs.seguir == 'true'
         run: date +%F > ultimo-automatico.txt
 
+      # Una prueba sin subir no avanza la serie: la próxima ejecución vuelve a hacer la misma parte
       - name: Guardar la serie en curso
-        if: always() && steps.revisar.outputs.seguir == 'true'
+        if: always() && steps.revisar.outputs.seguir == 'true' && (inputs.subir || 'si') == 'si'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
