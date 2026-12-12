@@ -30,7 +30,7 @@ export const Logo: React.FC = () => (
     <AbsoluteFill>
       <ThreeCanvas width={800} height={800} dpr={1}
         gl={{ antialias: true, preserveDrawingBuffer: true, alpha: true, toneMapping: THREE.ACESFilmicToneMapping }}>
-        <Camara pos={[0, 1.7, 5.2]} mira={[0, 1.55, 0]} fov={40} />
+        <Camara pos={[0, 1.55, 6.2]} mira={[0, 1.2, 0]} fov={40} />
         <ambientLight intensity={0.8} />
         <directionalLight position={[3, 5, 5]} intensity={2.2} />
         <ObjetoMagico nombre="cristal" t={0.6} position={[0, 2.05, 0]} scale={1.15} />
@@ -38,9 +38,9 @@ export const Logo: React.FC = () => (
         <ObjetoMagico nombre="espada" t={2.7} position={[1.05, 1.5, 0.4]} rotation={[0, 0, -0.5]} scale={0.75} />
       </ThreeCanvas>
     </AbsoluteFill>
-    {/* el texto va en la parte de abajo del círculo que muestra YouTube */}
-    <div style={{ position: "absolute", bottom: 120, width: "100%", display: "flex", justifyContent: "center" }}>
-      <Nombre tam={118} dosLineas />
+    {/* YouTube recorta la foto en un círculo: el texto va angosto y cerca del centro, para que quepa entero */}
+    <div style={{ position: "absolute", top: 400, width: "100%", display: "flex", justifyContent: "center" }}>
+      <Nombre tam={88} dosLineas />
     </div>
   </AbsoluteFill>
 );
