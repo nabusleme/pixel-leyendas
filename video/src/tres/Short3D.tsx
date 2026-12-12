@@ -95,8 +95,8 @@ const Contador: React.FC<{ t: number; dur: number; hasta: number; sufijo: string
   const s = spring({ frame: Math.round((t - desde) * FPS), fps: FPS, config: { damping: 11, stiffness: 160 } });
   return (
     <div style={{ position: "absolute", top, width: "100%", textAlign: "center", transform: `scale(${s})` }}>
-      <div style={estiloTexto(Math.min(150, 900 / (n.length * 0.66)), AMARILLO)}>{n}</div>
-      <div style={estiloTexto(sufijo.length > 14 ? 54 : 64)}>{sufijo}</div>
+      <div><span style={estiloTexto(Math.min(150, 900 / (n.length * 0.66)), AMARILLO)}>{n}</span></div>
+      {sufijo && <div><span style={estiloTexto(sufijo.length > 14 ? 54 : 64)}>{sufijo}</span></div>}
     </div>
   );
 };

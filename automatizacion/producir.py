@@ -180,9 +180,9 @@ def producir_uno(juego: str | None, subir: bool) -> Path:
 
 
 def rehacer(carpeta: str) -> None:
-    destino = Path(carpeta)
+    destino = Path(carpeta).resolve()  # absoluta: Remotion corre dentro de video/
     if not (destino / "guion.json").exists():
-        destino = SALIDA / carpeta
+        destino = SALIDA / Path(carpeta).name
     g = json.loads((destino / "guion.json").read_text(encoding="utf-8"))
     log(f"Rehaciendo: {g['titulo']}")
     hacer_video(g, destino.name, destino)

@@ -1,1 +1,31 @@
-{"actual": null, "terminadas": []}
+{
+ "actual": {
+  "juego": "Shadow of the Colossus",
+  "anio": 2005,
+  "clasificacion": "ESRB T",
+  "serie": "LA LEYENDA DE LOS COLOSOS",
+  "titulo_serie": "La historia completa de Shadow of the Colossus",
+  "partes": [
+   {
+    "titulo": "El pacto en la Tierra Prohibida",
+    "resumen": "Un joven guerrero llamado Wander cabalga con su fiel caballo Agro hacia la Tierra Prohibida, un territorio aislado del mundo donde está prohibido entrar. Lleva en brazos el cuerpo sin vida de Mono, una joven que fue sacrificada por tener un destino maldito. En el Santuario de Adoración, una voz misteriosa que se hace llamar Dormin le ofrece un trato: devolverá el alma de Mono si Wander destruye a los dieciséis colosos que habitan esas tierras. Armado con la Espada Antigua, cuya luz señala el camino, Wander acepta, aunque Dormin le advierte que el precio podría ser muy alto.",
+    "cliffhanger": "Cada vez que un coloso cae, unas sombras negras salen de su cuerpo y atraviesan a Wander. ¿Qué le están haciendo esas sombras?"
+   },
+   {
+    "titulo": "El precio de cada coloso",
+    "resumen": "Wander enfrenta a colosos gigantes, criaturas de piedra y pelaje que parecen montañas vivas, y uno a uno los derrota escalando sus cuerpos. Pero tras cada victoria cae desmayado y despierta en el santuario cada vez más pálido, con el cabello oscurecido y la mirada sombría. Mientras tanto, un hechicero llamado Lord Emon cabalga con sus soldados hacia la Tierra Prohibida, decidido a detenerlo, porque sabe que alguien está usando un hechizo prohibido. En el camino al último coloso, el puente se derrumba y Agro cae al abismo para salvar a Wander, que debe seguir completamente solo.",
+    "cliffhanger": "Wander derrota al último coloso justo cuando Emon llega al santuario. ¿Quién es realmente Dormin, y qué pasará ahora que los dieciséis colosos han caído?"
+   },
+   {
+    "titulo": "El despertar de Dormin",
+    "resumen": "La verdad se revela: Dormin era un ser antiguo cuyo poder fue dividido y sellado en los dieciséis colosos, y Wander, sin saberlo, lo ha liberado. Los soldados de Emon hieren a Wander, pero Dormin toma su cuerpo y se convierte en una enorme sombra con cuernos. Emon lanza la Espada Antigua al estanque del santuario, que abre un remolino de luz y arrastra a Dormin y a Wander hacia el fondo, mientras los soldados huyen y el camino a la Tierra Prohibida queda destruido para siempre. Entonces Mono despierta, y encuentra en el estanque a un bebé con pequeños cuernos: Wander, renacido. Agro regresa cojeando, y juntos suben a un jardín secreto en lo alto del santuario, dejando la leyenda abierta a un nuevo comienzo.",
+    "cliffhanger": ""
+   }
+  ],
+  "siguiente": 1,
+  "guiones": [],
+  "urls": [],
+  "inicio": "2026-12-12"
+ },
+ "terminadas": []
+}

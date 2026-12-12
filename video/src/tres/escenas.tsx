@@ -492,7 +492,7 @@ export const EscenaLeyenda: React.FC<PropsEscena> = ({ t, dur, toma }) => {
       {toma.objeto && <ObjetoMagico nombre={toma.objeto} t={t} position={[uno ? 0.55 : 0, 1.9, 1.4]} scale={uno ? 0.85 : 1.1} />}
       {uno && !dos && (
         <Figura nombre={uno} t={t}
-          position={toma.objeto ? [-0.75, 0, 1.4] : grande(uno) ? [0, 0, -3.2] : [0, 0, 1.4]}
+          position={toma.objeto ? [-0.75, 0, 1.4] : grande(uno) ? [0, 0, toma.escena === "templo" ? -1.2 : -3.2] : [0, 0, 1.4]}
           rotation={[0, toma.objeto ? 0.5 : grande(uno) ? -0.45 : 0.15, 0]} scale={grande(uno) ? 0.95 : 1.15} />
       )}
       {uno && dos && (
