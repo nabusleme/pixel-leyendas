@@ -1,0 +1,296 @@
+{
+ "audio": "episodios/ejemplo/voz.mp3",
+ "palabras": [
+  {
+   "texto": "¡Un",
+   "inicio": 0.09875,
+   "fin": 0.244958
+  },
+  {
+   "texto": "reino",
+   "inicio": 0.257125,
+   "fin": 0.525166
+  },
+  {
+   "texto": "entero",
+   "inicio": 0.537333,
+   "fin": 0.890666
+  },
+  {
+   "texto": "se",
+   "inicio": 0.902833,
+   "fin": 1.049041
+  },
+  {
+   "texto": "quedó",
+   "inicio": 1.061208,
+   "fin": 1.304874
+  },
+  {
+   "texto": "dormido",
+   "inicio": 1.317041,
+   "fin": 1.743457
+  },
+  {
+   "texto": "en",
+   "inicio": 1.755666,
+   "fin": 1.840957
+  },
+  {
+   "texto": "una",
+   "inicio": 1.853125,
+   "fin": 2.035875
+  },
+  {
+   "texto": "sola",
+   "inicio": 2.048041,
+   "fin": 2.340457
+  },
+  {
+   "texto": "noche!",
+   "inicio": 2.352625,
+   "fin": 2.766875
+  },
+  {
+   "texto": "Esta",
+   "inicio": 3.60625,
+   "fin": 3.923
+  },
+  {
+   "texto": "es",
+   "inicio": 3.935166,
+   "fin": 4.056999
+  },
+  {
+   "texto": "una",
+   "inicio": 4.069208,
+   "fin": 4.227583
+  },
+  {
+   "texto": "leyenda",
+   "inicio": 4.23975,
+   "fin": 4.593083
+  },
+  {
+   "texto": "inventada",
+   "inicio": 4.60525,
+   "fin": 5.129125
+  },
+  {
+   "texto": "para",
+   "inicio": 5.141333,
+   "fin": 5.372833
+  },
+  {
+   "texto": "probar",
+   "inicio": 5.385,
+   "fin": 5.713958
+  },
+  {
+   "texto": "el",
+   "inicio": 5.726125,
+   "fin": 5.823583
+  },
+  {
+   "texto": "canal.",
+   "inicio": 5.83575,
+   "fin": 6.237791
+  },
+  {
+   "texto": "El",
+   "inicio": 7.078458,
+   "fin": 7.273374
+  },
+  {
+   "texto": "viejo",
+   "inicio": 7.285583,
+   "fin": 7.577999
+  },
+  {
+   "texto": "rey",
+   "inicio": 7.590166,
+   "fin": 7.772916
+  },
+  {
+   "texto": "guardaba",
+   "inicio": 7.785083,
+   "fin": 8.235874
+  },
+  {
+   "texto": "un",
+   "inicio": 8.248041,
+   "fin": 8.357707
+  },
+  {
+   "texto": "cristal",
+   "inicio": 8.369875,
+   "fin": 8.808458
+  },
+  {
+   "texto": "que",
+   "inicio": 8.820666,
+   "fin": 8.942499
+  },
+  {
+   "texto": "brillaba",
+   "inicio": 8.954666,
+   "fin": 9.393249
+  },
+  {
+   "texto": "como",
+   "inicio": 9.405458,
+   "fin": 9.649124
+  },
+  {
+   "texto": "una",
+   "inicio": 9.661291,
+   "fin": 9.868416
+  },
+  {
+   "texto": "estrella.",
+   "inicio": 9.880583,
+   "fin": 10.367916
+  },
+  {
+   "texto": "Un",
+   "inicio": 11.208583,
+   "fin": 11.366958
+  },
+  {
+   "texto": "mago",
+   "inicio": 11.379125,
+   "fin": 11.634958
+  },
+  {
+   "texto": "oscuro",
+   "inicio": 11.647166,
+   "fin": 12.061416
+  },
+  {
+   "texto": "lo",
+   "inicio": 12.073583,
+   "fin": 12.183249
+  },
+  {
+   "texto": "robó",
+   "inicio": 12.195416,
+   "fin": 12.487832
+  },
+  {
+   "texto": "desde",
+   "inicio": 12.5,
+   "fin": 12.780208
+  },
+  {
+   "texto": "las",
+   "inicio": 12.792416,
+   "fin": 12.975166
+  },
+  {
+   "texto": "ruinas",
+   "inicio": 12.987333,
+   "fin": 13.340666
+  },
+  {
+   "texto": "del",
+   "inicio": 13.352833,
+   "fin": 13.499041
+  },
+  {
+   "texto": "norte.",
+   "inicio": 13.511208,
+   "fin": 13.925458
+  },
+  {
+   "texto": "¿Qué",
+   "inicio": 14.766083,
+   "fin": 14.900083
+  },
+  {
+   "texto": "pasará?",
+   "inicio": 14.912291,
+   "fin": 15.411791
+  },
+  {
+   "texto": "¡Sígueme",
+   "inicio": 16.264625,
+   "fin": 16.739791
+  },
+  {
+   "texto": "para",
+   "inicio": 16.751958,
+   "fin": 16.946874
+  },
+  {
+   "texto": "ver",
+   "inicio": 16.959083,
+   "fin": 17.153999
+  },
+  {
+   "texto": "la",
+   "inicio": 17.166166,
+   "fin": 17.263624
+  },
+  {
+   "texto": "parte",
+   "inicio": 17.275833,
+   "fin": 17.592583
+  },
+  {
+   "texto": "2!",
+   "inicio": 17.604791,
+   "fin": 18.006832
+  }
+ ],
+ "finVoz": 18.006832,
+ "enfasis": [
+  1.317041,
+  8.369875,
+  11.379125
+ ],
+ "serie": "LA LEYENDA DE PRUEBA",
+ "parte": 1,
+ "total": 3,
+ "cierre": 14.766083,
+ "tomas": [
+  {
+   "escena": "reino",
+   "luz": "noche",
+   "efecto": "magia",
+   "desde": 0,
+   "hasta": 3.606
+  },
+  {
+   "escena": "aldea",
+   "figura": "aldeano",
+   "luz": "atardecer",
+   "texto": "SOLO UNA PRUEBA",
+   "desde": 3.606,
+   "hasta": 7.078
+  },
+  {
+   "escena": "trono",
+   "figura": "rey",
+   "objeto": "cristal",
+   "texto": "EL CRISTAL",
+   "desde": 7.078,
+   "hasta": 11.209
+  },
+  {
+   "escena": "ruinas",
+   "figura": "mago",
+   "figura2": "villano",
+   "efecto": "destello",
+   "texto": "¡ROBADO!",
+   "desde": 11.209,
+   "hasta": 14.766
+  },
+  {
+   "escena": "abismo",
+   "figura": "heroe",
+   "desde": 14.766,
+   "hasta": 19.607
+  }
+ ],
+ "gancho": "EL REINO DORMIDO"
+}
