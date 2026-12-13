@@ -4,12 +4,10 @@
 name: Video diario
 
 on:
-  schedule:
-    # GitHub a veces atrasa o se salta los horarios automáticos, así que lo intenta cada media hora
-    # durante la mañana (hora UTC: cubre el horario de verano y de invierno de Chile). El paso
-    # "Revisar si toca hoy" deja hacer el video solo una vez por día.
-    - cron: "55 11 * * *"
-    - cron: "25,55 12-15 * * *"
+  # AUTOMATIZACIÓN DETENIDA (2026-12-13, a pedido): para reactivarla, quita los "#" de estas 3 líneas.
+  # schedule:
+  #   - cron: "55 11 * * *"
+  #   - cron: "25,55 12-15 * * *"
   workflow_dispatch:
     inputs:
       juego:
