@@ -39,6 +39,10 @@ ZONA = "America/Santiago"
 MARGEN = dt.timedelta(minutes=30)  # si la hora de hoy está más cerca que esto, se pasa a mañana
 SEPARACION = dt.timedelta(hours=3)  # entre videos subidos en la misma tanda
 _programados: list[dt.datetime] = []
+# Días (hora de Chile) que ya tienen un video programado: producir.py los llena desde historial.json,
+# para que un video lanzado a mano no salga el mismo día que el del día siguiente.
+DIAS_OCUPADOS: set[dt.date] = set()
+ultima_publicacion: dt.datetime | None = None
 
 
 def hora_publicacion(ahora: dt.datetime | None = None, ocupadas: list[dt.datetime] | None = None) -> dt.datetime | None:
@@ -53,6 +57,8 @@ def hora_publicacion(ahora: dt.datetime | None = None, ocupadas: list[dt.datetim
     if cuando < ahora + MARGEN:
         cuando += dt.timedelta(days=1)
     ocupadas = _programados if ocupadas is None else ocupadas
+    while cuando.date() in DIAS_OCUPADOS:
+        cuando += dt.timedelta(days=1)
     while any(abs(cuando - o) < SEPARACION for o in ocupadas):
         cuando += SEPARACION
     return cuando
@@ -170,6 +176,8 @@ def subir_carpeta(carpeta: Path, log=print) -> str | None:
     log(f"Subiendo a YouTube (privado): {titulo_completo(g)}")
     url = subir_video(carpeta / "video.mp4", titulo_completo(g), descripcion_completa(g, anteriores), g["tags"], publicar)
     marca.write_text(url + "\n", encoding="utf-8")
+    global ultima_publicacion
+    ultima_publicacion = publicar
     if publicar:
         _programados.append(publicar)
         log(f"Subido: {url} — se hace público solo el {publicar:%d-%m a las %H:%M} (hora de Chile)")

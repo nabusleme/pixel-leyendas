@@ -170,9 +170,14 @@ def producir_uno(juego: str | None, subir: bool) -> Path:
     log(f"Listo: {destino}")
 
     if subir and youtube.hay_credenciales():
+        for h in historial:  # un video por día: no repetir un día que ya tiene uno programado
+            if h.get("publica"):
+                youtube.DIAS_OCUPADOS.add(dt.date.fromisoformat(h["publica"][:10]))
         url = youtube.subir_carpeta(destino, log=log)
         if url:
             entrada["youtube"] = url
+            if youtube.ultima_publicacion:
+                entrada["publica"] = youtube.ultima_publicacion.isoformat()
             actual["urls"][-1] = url
             escribir(HISTORIAL, historial)
             escribir(SERIES, series)
