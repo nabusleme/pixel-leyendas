@@ -1,0 +1,210 @@
+{
+ "titulo": "Shadow of the Colossus: el pacto prohibido para revivir a Mono",
+ "descripcion": "Un joven guerrero cruza a la Tierra Prohibida con una sola misión: devolverle la vida a quien perdió. Descubre el misterioso trato que hizo con una voz llamada Dormin. Sigue la serie completa y no te pierdas ninguna parte.",
+ "tags": [
+  "shadow of the colossus",
+  "lore",
+  "historia de videojuegos",
+  "wander",
+  "dormin",
+  "mono",
+  "agro",
+  "colosos",
+  "tierra prohibida",
+  "leyendas de videojuegos",
+  "team ico"
+ ],
+ "miniatura": "PACTO CON DORMIN",
+ "ganchos_candidatos": [
+  "¡Wander entró a la Tierra Prohibida para desafiar a la muerte!",
+  "¿Destruirías dieciséis colosos para salvar a alguien?",
+  "¡Una voz misteriosa le ofreció revivir a Mono!"
+ ],
+ "guion": "¡Wander entró a la Tierra Prohibida para desafiar a la muerte! Esta es la leyenda de Shadow of the Colossus, del año 2005. Wander, un joven guerrero, cabalga sobre su fiel caballo Agro. Cruza un puente enorme hacia la Tierra Prohibida, aislada del mundo. En sus brazos lleva a una joven envuelta en una tela. Se llama Mono, y ya no tiene vida. Fue sacrificada por tener un destino maldito. Wander llega al Santuario de Adoración, un templo enorme y silencioso. Recuesta a Mono sobre un altar de piedra. Entonces, desde lo alto, retumba una voz misteriosa: Dormin. Dormin dice que tal vez pueda devolverle el alma a Mono. A cambio, Wander debe destruir a los dieciséis colosos que habitan estas tierras. Wander alza la Espada Antigua hacia el sol. Un rayo de luz señala el camino hacia el primer coloso. Dormin le advierte que el precio podría ser muy alto. Wander responde que no le importa. Pero cada vez que un coloso cae, unas sombras negras salen de su cuerpo y atraviesan a Wander. ¿Qué le están haciendo esas sombras? ¿Qué pasará? ¡Sígueme para ver la parte 2!",
+ "afirmaciones": [
+  "Shadow of the Colossus es un videojuego del año 2005.",
+  "El protagonista es un joven guerrero llamado Wander.",
+  "Wander cabalga sobre su caballo Agro.",
+  "Wander cruza un puente enorme para llegar a la Tierra Prohibida.",
+  "La Tierra Prohibida es un territorio aislado del mundo.",
+  "Wander lleva en brazos el cuerpo sin vida de una joven envuelta en una tela.",
+  "La joven se llama Mono.",
+  "Mono fue sacrificada por tener un destino maldito.",
+  "Wander llega al Santuario de Adoración, un gran templo.",
+  "Wander coloca a Mono sobre un altar de piedra.",
+  "Una voz misteriosa llamada Dormin habla desde lo alto del santuario.",
+  "Dormin dice que podría ser posible devolverle el alma a Mono.",
+  "A cambio, Wander debe destruir a los dieciséis colosos que habitan la Tierra Prohibida.",
+  "Al alzar la Espada Antigua hacia la luz del sol, un rayo de luz señala el camino hacia los colosos.",
+  "Dormin advierte a Wander que el precio podría ser muy alto.",
+  "Wander responde que no le importa.",
+  "Cada vez que un coloso cae, unas sombras negras salen de su cuerpo y atraviesan a Wander."
+ ],
+ "enfasis": [
+  "Tierra Prohibida",
+  "Mono",
+  "Dormin",
+  "dieciséis colosos",
+  "Espada Antigua",
+  "sombras negras"
+ ],
+ "juego": "Shadow of the Colossus",
+ "serie": "LA LEYENDA DE LOS COLOSOS",
+ "titulo_serie": "La historia completa de Shadow of the Colossus",
+ "parte": 1,
+ "total": 3,
+ "cierre": "¿Qué pasará? ¡Sígueme para ver la parte 2!",
+ "tema": "Shadow of the Colossus — parte 1",
+ "anteriores_urls": [],
+ "tomas3d": [
+  {
+   "n": 1,
+   "escena": "ruinas",
+   "figura": "heroe",
+   "figura2": "monstruo",
+   "luz": "atardecer",
+   "efecto": "temblor",
+   "texto": "TIERRA PROHIBIDA"
+  },
+  {
+   "n": 1,
+   "escena": "ruinas",
+   "figura": "monstruo",
+   "luz": "noche",
+   "efecto": "destello",
+   "texto": "LA LEYENDA",
+   "contador": {
+    "hasta": 2005,
+    "sufijo": ""
+   }
+  },
+  {
+   "n": 1,
+   "escena": "desierto",
+   "figura": "heroe",
+   "luz": "dia",
+   "texto": "WANDER",
+   "texto2": "Y AGRO"
+  },
+  {
+   "n": 1,
+   "escena": "ruinas",
+   "figura": "heroe",
+   "luz": "dia",
+   "texto": "EL GRAN PUENTE"
+  },
+  {
+   "n": 1,
+   "escena": "desierto",
+   "figura": "heroe",
+   "figura2": "heroina",
+   "luz": "atardecer"
+  },
+  {
+   "n": 1,
+   "escena": "abismo",
+   "figura": "heroina",
+   "efecto": "magia",
+   "texto": "MONO"
+  },
+  {
+   "n": 1,
+   "escena": "trono",
+   "figura": "rey",
+   "figura2": "heroina",
+   "texto": "DESTINO MALDITO"
+  },
+  {
+   "n": 1,
+   "escena": "templo",
+   "figura": "heroe",
+   "texto": "SANTUARIO"
+  },
+  {
+   "n": 1,
+   "escena": "templo",
+   "figura": "heroina",
+   "efecto": "magia",
+   "texto": "EL ALTAR"
+  },
+  {
+   "n": 1,
+   "escena": "templo",
+   "figura": "fantasma",
+   "efecto": "destello",
+   "texto": "DORMIN"
+  },
+  {
+   "n": 1,
+   "escena": "abismo",
+   "figura": "fantasma",
+   "figura2": "heroina",
+   "efecto": "magia",
+   "texto": "SU ALMA"
+  },
+  {
+   "n": 1,
+   "escena": "ruinas",
+   "figura": "monstruo",
+   "luz": "dia",
+   "efecto": "temblor",
+   "contador": {
+    "hasta": 16,
+    "sufijo": "COLOSOS"
+   }
+  },
+  {
+   "n": 1,
+   "escena": "desierto",
+   "figura": "heroe",
+   "objeto": "espada",
+   "luz": "dia",
+   "efecto": "destello",
+   "texto": "ESPADA ANTIGUA"
+  },
+  {
+   "n": 1,
+   "escena": "bosque",
+   "figura": "heroe",
+   "luz": "noche",
+   "efecto": "magia",
+   "texto": "EL PRIMER COLOSO"
+  },
+  {
+   "n": 1,
+   "escena": "templo",
+   "figura": "fantasma",
+   "figura2": "heroe",
+   "texto": "EL PRECIO"
+  },
+  {
+   "n": 1,
+   "escena": "volcan",
+   "figura": "heroe",
+   "luz": "atardecer",
+   "efecto": "brasas",
+   "texto": "NO LE IMPORTA"
+  },
+  {
+   "n": 1,
+   "escena": "ruinas",
+   "figura": "heroe",
+   "figura2": "monstruo",
+   "luz": "noche",
+   "efecto": "temblor",
+   "texto": "SOMBRAS NEGRAS"
+  },
+  {
+   "n": 1,
+   "escena": "abismo",
+   "figura": "fantasma",
+   "figura2": "heroe",
+   "efecto": "magia"
+  },
+  {
+   "n": 2,
+   "escena": "mazmorra",
+   "figura": "fantasma"
+  }
+ ]
+}
