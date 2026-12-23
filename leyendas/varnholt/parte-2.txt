@@ -1,0 +1,12 @@
+[diente] Su nombre ya estaba escrito. Solo faltaba que ella lo olvidara.
+[rugido] La campana rugió. Pero Ysra no podía oírla. Así que la criatura hizo algo peor: le mostró recuerdos.
+[recuerdos] Su casa. Su primer farol. La sonrisa de su hermano, Teo, el invierno antes de morir.
+[precio] Eran hermosos. Y cada uno que miraba, se borraba para siempre.
+[ajeno] Pero uno de esos recuerdos no era suyo. Una mujer encadenaba la campana, con un farol en la mano.
+[primera] Era la primera farolera. Para encerrarla, le entregó su propio nombre. Por eso nadie la recuerda.
+[cadenas] Entonces Ysra miró las cadenas. No estaban rotas. Alguien las había abierto con llave.
+[huida] Tiró de la cuerda y subió, con la boca detrás.
+[arriba] Arriba la esperaba una mujer, con el farol apagado y la llave en la mano.
+[madre] Era su madre. Había soltado a la campana para olvidar a Teo.
+[labios] Miró a Ysra, y Ysra leyó sus labios: <madre>¿y tú, quién eres?</madre>
+[cierre] ¿Tú la perdonarías? Sígueme para ver el final.

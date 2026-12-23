@@ -1,0 +1,12 @@
+[gancho] Para salvar a cuarenta familias, solo tenía que desaparecer.
+[salida] La boca ya salía de la mina. Y su madre la miraba como a una extraña.
+[trato] La criatura le ofreció un trato: devolverle a su madre. A cambio, se quedaría con el pueblo.
+[valle] Ysra miró el valle. Cuarenta faroles apagados. Cuarenta familias que ya no se conocían.
+[llave] Entonces tomó la llave, abrazó a su madre, y caminó hacia la boca.
+[nombre] Le entregó lo único que le quedaba. Su nombre.
+[silencio] Y la campana, por fin, calló.
+[regreso] Al amanecer, los nombres volvieron. El minero abrazó a su hija. Y su madre pudo llorar a Teo.
+[plato] Esa noche puso un plato de más en la mesa. <madre>¿Para quién era?</madre>
+[faroles] Afuera, alguien había encendido los cuarenta faroles. Nadie supo quién.
+[lejos] Y muy lejos, en otro pueblo, otra campana empezó a moverse.
+[cierre] ¿Tú darías tu nombre? Sígueme: la próxima leyenda ya empezó.

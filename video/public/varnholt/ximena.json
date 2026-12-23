@@ -1,0 +1,202 @@
+{
+ "voz": "varnholt/ximena.mp3",
+ "inicioVoz": 0.7,
+ "palabras": [
+  {
+   "texto": "Bajo",
+   "inicio": 0.8,
+   "fin": 1.191
+  },
+  {
+   "texto": "la",
+   "inicio": 1.204,
+   "fin": 1.321
+  },
+  {
+   "texto": "abadía",
+   "inicio": 1.334,
+   "fin": 1.738
+  },
+  {
+   "texto": "de",
+   "inicio": 1.751,
+   "fin": 1.829
+  },
+  {
+   "texto": "Varnholt",
+   "inicio": 1.842,
+   "fin": 2.323
+  },
+  {
+   "texto": "hay",
+   "inicio": 2.336,
+   "fin": 2.48
+  },
+  {
+   "texto": "una",
+   "inicio": 2.493,
+   "fin": 2.662
+  },
+  {
+   "texto": "campana",
+   "inicio": 2.675,
+   "fin": 3.17
+  },
+  {
+   "texto": "que",
+   "inicio": 3.183,
+   "fin": 3.3
+  },
+  {
+   "texto": "nadie",
+   "inicio": 3.313,
+   "fin": 3.613
+  },
+  {
+   "texto": "debe",
+   "inicio": 3.626,
+   "fin": 3.847
+  },
+  {
+   "texto": "tocar.",
+   "inicio": 3.86,
+   "fin": 4.316
+  },
+  {
+   "texto": "Una",
+   "inicio": 5.242,
+   "fin": 5.555
+  },
+  {
+   "texto": "noche,",
+   "inicio": 5.568,
+   "fin": 5.997
+  },
+  {
+   "texto": "sonó",
+   "inicio": 6.141,
+   "fin": 6.414
+  },
+  {
+   "texto": "sola.",
+   "inicio": 6.427,
+   "fin": 6.922
+  },
+  {
+   "texto": "Y",
+   "inicio": 7.82,
+   "fin": 7.977
+  },
+  {
+   "texto": "quien",
+   "inicio": 7.99,
+   "fin": 8.198
+  },
+  {
+   "texto": "la",
+   "inicio": 8.211,
+   "fin": 8.341
+  },
+  {
+   "texto": "oyó,",
+   "inicio": 8.354,
+   "fin": 8.706
+  },
+  {
+   "texto": "olvidó",
+   "inicio": 8.849,
+   "fin": 9.253
+  },
+  {
+   "texto": "el",
+   "inicio": 9.266,
+   "fin": 9.357
+  },
+  {
+   "texto": "nombre",
+   "inicio": 9.37,
+   "fin": 9.695
+  },
+  {
+   "texto": "de",
+   "inicio": 9.708,
+   "fin": 9.826
+  },
+  {
+   "texto": "alguien",
+   "inicio": 9.839,
+   "fin": 10.164
+  },
+  {
+   "texto": "a",
+   "inicio": 10.177,
+   "fin": 10.242
+  },
+  {
+   "texto": "quien",
+   "inicio": 10.255,
+   "fin": 10.49
+  },
+  {
+   "texto": "amaba.",
+   "inicio": 10.503,
+   "fin": 11.01
+  },
+  {
+   "texto": "Solo",
+   "inicio": 11.922,
+   "fin": 12.365
+  },
+  {
+   "texto": "Ysra",
+   "inicio": 12.378,
+   "fin": 12.651
+  },
+  {
+   "texto": "los",
+   "inicio": 12.664,
+   "fin": 12.833
+  },
+  {
+   "texto": "recordaba",
+   "inicio": 12.846,
+   "fin": 13.393
+  },
+  {
+   "texto": "a",
+   "inicio": 13.406,
+   "fin": 13.484
+  },
+  {
+   "texto": "todos.",
+   "inicio": 13.497,
+   "fin": 14.057
+  },
+  {
+   "texto": "Porque",
+   "inicio": 14.956,
+   "fin": 15.346
+  },
+  {
+   "texto": "Ysra",
+   "inicio": 15.359,
+   "fin": 15.659
+  },
+  {
+   "texto": "no",
+   "inicio": 15.672,
+   "fin": 15.802
+  },
+  {
+   "texto": "podía",
+   "inicio": 15.815,
+   "fin": 16.245
+  },
+  {
+   "texto": "oír.",
+   "inicio": 16.258,
+   "fin": 16.661
+  }
+ ],
+ "musica": null
+}

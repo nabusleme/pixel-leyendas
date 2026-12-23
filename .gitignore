@@ -7,3 +7,4 @@ automatizacion/client_secret*.json
 automatizacion/token.json
 video/public/episodios/*
 !video/public/episodios/ejemplo/
+video/public/varnholt/Track*.wav

@@ -1,0 +1,797 @@
+{
+ "voz": "varnholt/parte-3.mp3",
+ "inicioVoz": 0.35,
+ "escenas": [
+  {
+   "id": "gancho",
+   "palabras": [
+    {
+     "texto": "Para",
+     "inicio": 0.45,
+     "fin": 0.705
+    },
+    {
+     "texto": "salvar",
+     "inicio": 0.718,
+     "fin": 1.037
+    },
+    {
+     "texto": "a",
+     "inicio": 1.05,
+     "fin": 1.088
+    },
+    {
+     "texto": "cuarenta",
+     "inicio": 1.1,
+     "fin": 1.496
+    },
+    {
+     "texto": "familias,",
+     "inicio": 1.509,
+     "fin": 2.083
+    },
+    {
+     "texto": "solo",
+     "inicio": 2.3,
+     "fin": 2.58
+    },
+    {
+     "texto": "tenía",
+     "inicio": 2.593,
+     "fin": 2.899
+    },
+    {
+     "texto": "que",
+     "inicio": 2.912,
+     "fin": 3.014
+    },
+    {
+     "texto": "desaparecer.",
+     "inicio": 3.027,
+     "fin": 3.817
+    }
+   ]
+  },
+  {
+   "id": "salida",
+   "palabras": [
+    {
+     "texto": "La",
+     "inicio": 4.699,
+     "fin": 4.929
+    },
+    {
+     "texto": "boca",
+     "inicio": 4.941,
+     "fin": 5.209
+    },
+    {
+     "texto": "ya",
+     "inicio": 5.222,
+     "fin": 5.362
+    },
+    {
+     "texto": "salía",
+     "inicio": 5.375,
+     "fin": 5.719
+    },
+    {
+     "texto": "de",
+     "inicio": 5.732,
+     "fin": 5.809
+    },
+    {
+     "texto": "la",
+     "inicio": 5.821,
+     "fin": 5.911
+    },
+    {
+     "texto": "mina.",
+     "inicio": 5.923,
+     "fin": 6.408
+    },
+    {
+     "texto": "Y",
+     "inicio": 7.288,
+     "fin": 7.454
+    },
+    {
+     "texto": "su",
+     "inicio": 7.467,
+     "fin": 7.607
+    },
+    {
+     "texto": "madre",
+     "inicio": 7.62,
+     "fin": 7.888
+    },
+    {
+     "texto": "la",
+     "inicio": 7.901,
+     "fin": 8.003
+    },
+    {
+     "texto": "miraba",
+     "inicio": 8.015,
+     "fin": 8.372
+    },
+    {
+     "texto": "como",
+     "inicio": 8.385,
+     "fin": 8.628
+    },
+    {
+     "texto": "a",
+     "inicio": 8.64,
+     "fin": 8.679
+    },
+    {
+     "texto": "una",
+     "inicio": 8.691,
+     "fin": 8.857
+    },
+    {
+     "texto": "extraña.",
+     "inicio": 8.87,
+     "fin": 9.546
+    }
+   ]
+  },
+  {
+   "id": "trato",
+   "palabras": [
+    {
+     "texto": "La",
+     "inicio": 10.425,
+     "fin": 10.693
+    },
+    {
+     "texto": "criatura",
+     "inicio": 10.706,
+     "fin": 11.153
+    },
+    {
+     "texto": "le",
+     "inicio": 11.165,
+     "fin": 11.267
+    },
+    {
+     "texto": "ofreció",
+     "inicio": 11.28,
+     "fin": 11.688
+    },
+    {
+     "texto": "un",
+     "inicio": 11.701,
+     "fin": 11.829
+    },
+    {
+     "texto": "trato:",
+     "inicio": 11.841,
+     "fin": 12.198
+    },
+    {
+     "texto": "devolverle",
+     "inicio": 12.415,
+     "fin": 12.938
+    },
+    {
+     "texto": "a",
+     "inicio": 12.951,
+     "fin": 13.002
+    },
+    {
+     "texto": "su",
+     "inicio": 13.015,
+     "fin": 13.168
+    },
+    {
+     "texto": "madre.",
+     "inicio": 13.181,
+     "fin": 13.691
+    },
+    {
+     "texto": "A",
+     "inicio": 14.571,
+     "fin": 14.737
+    },
+    {
+     "texto": "cambio,",
+     "inicio": 14.75,
+     "fin": 15.235
+    },
+    {
+     "texto": "se",
+     "inicio": 15.477,
+     "fin": 15.617
+    },
+    {
+     "texto": "quedaría",
+     "inicio": 15.63,
+     "fin": 16.038
+    },
+    {
+     "texto": "con",
+     "inicio": 16.051,
+     "fin": 16.204
+    },
+    {
+     "texto": "el",
+     "inicio": 16.217,
+     "fin": 16.332
+    },
+    {
+     "texto": "pueblo.",
+     "inicio": 16.344,
+     "fin": 16.855
+    }
+   ]
+  },
+  {
+   "id": "valle",
+   "palabras": [
+    {
+     "texto": "Ysra",
+     "inicio": 17.734,
+     "fin": 18.155
+    },
+    {
+     "texto": "miró",
+     "inicio": 18.168,
+     "fin": 18.436
+    },
+    {
+     "texto": "el",
+     "inicio": 18.448,
+     "fin": 18.525
+    },
+    {
+     "texto": "valle.",
+     "inicio": 18.538,
+     "fin": 19.061
+    },
+    {
+     "texto": "Cuarenta",
+     "inicio": 19.941,
+     "fin": 20.413
+    },
+    {
+     "texto": "faroles",
+     "inicio": 20.426,
+     "fin": 20.846
+    },
+    {
+     "texto": "apagados.",
+     "inicio": 20.859,
+     "fin": 21.586
+    },
+    {
+     "texto": "Cuarenta",
+     "inicio": 22.466,
+     "fin": 22.951
+    },
+    {
+     "texto": "familias",
+     "inicio": 22.964,
+     "fin": 23.423
+    },
+    {
+     "texto": "que",
+     "inicio": 23.436,
+     "fin": 23.55
+    },
+    {
+     "texto": "ya",
+     "inicio": 23.563,
+     "fin": 23.691
+    },
+    {
+     "texto": "no",
+     "inicio": 23.704,
+     "fin": 23.818
+    },
+    {
+     "texto": "se",
+     "inicio": 23.831,
+     "fin": 23.946
+    },
+    {
+     "texto": "conocían.",
+     "inicio": 23.959,
+     "fin": 24.686
+    }
+   ]
+  },
+  {
+   "id": "llave",
+   "palabras": [
+    {
+     "texto": "Entonces",
+     "inicio": 25.566,
+     "fin": 26.217
+    },
+    {
+     "texto": "tomó",
+     "inicio": 26.23,
+     "fin": 26.459
+    },
+    {
+     "texto": "la",
+     "inicio": 26.472,
+     "fin": 26.574
+    },
+    {
+     "texto": "llave,",
+     "inicio": 26.587,
+     "fin": 26.906
+    },
+    {
+     "texto": "abrazó",
+     "inicio": 27.148,
+     "fin": 27.492
+    },
+    {
+     "texto": "a",
+     "inicio": 27.505,
+     "fin": 27.543
+    },
+    {
+     "texto": "su",
+     "inicio": 27.556,
+     "fin": 27.696
+    },
+    {
+     "texto": "madre,",
+     "inicio": 27.709,
+     "fin": 28.054
+    },
+    {
+     "texto": "y",
+     "inicio": 28.334,
+     "fin": 28.36
+    },
+    {
+     "texto": "caminó",
+     "inicio": 28.372,
+     "fin": 28.691
+    },
+    {
+     "texto": "hacia",
+     "inicio": 28.704,
+     "fin": 28.895
+    },
+    {
+     "texto": "la",
+     "inicio": 28.908,
+     "fin": 28.997
+    },
+    {
+     "texto": "boca.",
+     "inicio": 29.01,
+     "fin": 29.495
+    }
+   ]
+  },
+  {
+   "id": "nombre",
+   "palabras": [
+    {
+     "texto": "Le",
+     "inicio": 30.375,
+     "fin": 30.63
+    },
+    {
+     "texto": "entregó",
+     "inicio": 30.642,
+     "fin": 30.999
+    },
+    {
+     "texto": "lo",
+     "inicio": 31.012,
+     "fin": 31.127
+    },
+    {
+     "texto": "único",
+     "inicio": 31.14,
+     "fin": 31.446
+    },
+    {
+     "texto": "que",
+     "inicio": 31.459,
+     "fin": 31.561
+    },
+    {
+     "texto": "le",
+     "inicio": 31.573,
+     "fin": 31.663
+    },
+    {
+     "texto": "quedaba.",
+     "inicio": 31.676,
+     "fin": 32.262
+    },
+    {
+     "texto": "Su",
+     "inicio": 33.142,
+     "fin": 33.461
+    },
+    {
+     "texto": "nombre.",
+     "inicio": 33.474,
+     "fin": 33.971
+    }
+   ]
+  },
+  {
+   "id": "silencio",
+   "palabras": [
+    {
+     "texto": "Y",
+     "inicio": 34.852,
+     "fin": 35.017
+    },
+    {
+     "texto": "la",
+     "inicio": 35.03,
+     "fin": 35.132
+    },
+    {
+     "texto": "campana,",
+     "inicio": 35.145,
+     "fin": 35.655
+    },
+    {
+     "texto": "por",
+     "inicio": 35.897,
+     "fin": 36.076
+    },
+    {
+     "texto": "fin,",
+     "inicio": 36.089,
+     "fin": 36.408
+    },
+    {
+     "texto": "calló.",
+     "inicio": 36.663,
+     "fin": 37.135
+    }
+   ]
+  },
+  {
+   "id": "regreso",
+   "palabras": [
+    {
+     "texto": "Al",
+     "inicio": 38.015,
+     "fin": 38.244
+    },
+    {
+     "texto": "amanecer,",
+     "inicio": 38.257,
+     "fin": 38.844
+    },
+    {
+     "texto": "los",
+     "inicio": 39.099,
+     "fin": 39.265
+    },
+    {
+     "texto": "nombres",
+     "inicio": 39.278,
+     "fin": 39.609
+    },
+    {
+     "texto": "volvieron.",
+     "inicio": 39.622,
+     "fin": 40.336
+    },
+    {
+     "texto": "El",
+     "inicio": 41.217,
+     "fin": 41.446
+    },
+    {
+     "texto": "minero",
+     "inicio": 41.459,
+     "fin": 41.829
+    },
+    {
+     "texto": "abrazó",
+     "inicio": 41.842,
+     "fin": 42.212
+    },
+    {
+     "texto": "a",
+     "inicio": 42.224,
+     "fin": 42.263
+    },
+    {
+     "texto": "su",
+     "inicio": 42.276,
+     "fin": 42.48
+    },
+    {
+     "texto": "hija.",
+     "inicio": 42.492,
+     "fin": 42.951
+    },
+    {
+     "texto": "Y",
+     "inicio": 43.832,
+     "fin": 44.01
+    },
+    {
+     "texto": "su",
+     "inicio": 44.023,
+     "fin": 44.163
+    },
+    {
+     "texto": "madre",
+     "inicio": 44.176,
+     "fin": 44.495
+    },
+    {
+     "texto": "pudo",
+     "inicio": 44.508,
+     "fin": 44.776
+    },
+    {
+     "texto": "llorar",
+     "inicio": 44.788,
+     "fin": 45.094
+    },
+    {
+     "texto": "a",
+     "inicio": 45.107,
+     "fin": 45.158
+    },
+    {
+     "texto": "Teo.",
+     "inicio": 45.171,
+     "fin": 45.643
+    }
+   ]
+  },
+  {
+   "id": "plato",
+   "palabras": [
+    {
+     "texto": "Esa",
+     "inicio": 46.522,
+     "fin": 46.841
+    },
+    {
+     "texto": "noche",
+     "inicio": 46.854,
+     "fin": 47.16
+    },
+    {
+     "texto": "puso",
+     "inicio": 47.173,
+     "fin": 47.441
+    },
+    {
+     "texto": "un",
+     "inicio": 47.454,
+     "fin": 47.568
+    },
+    {
+     "texto": "plato",
+     "inicio": 47.581,
+     "fin": 47.887
+    },
+    {
+     "texto": "de",
+     "inicio": 47.9,
+     "fin": 47.989
+    },
+    {
+     "texto": "más",
+     "inicio": 48.002,
+     "fin": 48.219
+    },
+    {
+     "texto": "en",
+     "inicio": 48.232,
+     "fin": 48.308
+    },
+    {
+     "texto": "la",
+     "inicio": 48.321,
+     "fin": 48.41
+    },
+    {
+     "texto": "mesa.",
+     "inicio": 48.423,
+     "fin": 48.946
+    },
+    {
+     "texto": "¿Para",
+     "inicio": 49.641,
+     "fin": 49.875
+    },
+    {
+     "texto": "quién",
+     "inicio": 49.891,
+     "fin": 50.219
+    },
+    {
+     "texto": "era?",
+     "inicio": 50.219,
+     "fin": 50.5
+    }
+   ]
+  },
+  {
+   "id": "faroles",
+   "palabras": [
+    {
+     "texto": "Afuera,",
+     "inicio": 51.573,
+     "fin": 52.122
+    },
+    {
+     "texto": "alguien",
+     "inicio": 52.403,
+     "fin": 52.709
+    },
+    {
+     "texto": "había",
+     "inicio": 52.721,
+     "fin": 52.951
+    },
+    {
+     "texto": "encendido",
+     "inicio": 52.964,
+     "fin": 53.436
+    },
+    {
+     "texto": "los",
+     "inicio": 53.448,
+     "fin": 53.627
+    },
+    {
+     "texto": "cuarenta",
+     "inicio": 53.64,
+     "fin": 54.035
+    },
+    {
+     "texto": "faroles.",
+     "inicio": 54.048,
+     "fin": 54.698
+    },
+    {
+     "texto": "Nadie",
+     "inicio": 55.605,
+     "fin": 55.975
+    },
+    {
+     "texto": "supo",
+     "inicio": 55.988,
+     "fin": 56.268
+    },
+    {
+     "texto": "quién.",
+     "inicio": 56.281,
+     "fin": 56.728
+    }
+   ]
+  },
+  {
+   "id": "lejos",
+   "palabras": [
+    {
+     "texto": "Y",
+     "inicio": 57.607,
+     "fin": 57.773
+    },
+    {
+     "texto": "muy",
+     "inicio": 57.786,
+     "fin": 57.952
+    },
+    {
+     "texto": "lejos,",
+     "inicio": 57.964,
+     "fin": 58.411
+    },
+    {
+     "texto": "en",
+     "inicio": 58.628,
+     "fin": 58.742
+    },
+    {
+     "texto": "otro",
+     "inicio": 58.755,
+     "fin": 58.985
+    },
+    {
+     "texto": "pueblo,",
+     "inicio": 58.997,
+     "fin": 59.393
+    },
+    {
+     "texto": "otra",
+     "inicio": 59.673,
+     "fin": 59.852
+    },
+    {
+     "texto": "campana",
+     "inicio": 59.865,
+     "fin": 60.311
+    },
+    {
+     "texto": "empezó",
+     "inicio": 60.324,
+     "fin": 60.681
+    },
+    {
+     "texto": "a",
+     "inicio": 60.694,
+     "fin": 60.719
+    },
+    {
+     "texto": "moverse.",
+     "inicio": 60.732,
+     "fin": 61.37
+    }
+   ]
+  },
+  {
+   "id": "cierre",
+   "palabras": [
+    {
+     "texto": "¿Tú",
+     "inicio": 62.25,
+     "fin": 62.441
+    },
+    {
+     "texto": "darías",
+     "inicio": 62.454,
+     "fin": 62.811
+    },
+    {
+     "texto": "tu",
+     "inicio": 62.823,
+     "fin": 62.913
+    },
+    {
+     "texto": "nombre?",
+     "inicio": 62.925,
+     "fin": 63.397
+    },
+    {
+     "texto": "Sígueme:",
+     "inicio": 64.278,
+     "fin": 64.852
+    },
+    {
+     "texto": "la",
+     "inicio": 65.094,
+     "fin": 65.196
+    },
+    {
+     "texto": "próxima",
+     "inicio": 65.209,
+     "fin": 65.63
+    },
+    {
+     "texto": "leyenda",
+     "inicio": 65.643,
+     "fin": 66.026
+    },
+    {
+     "texto": "ya",
+     "inicio": 66.038,
+     "fin": 66.191
+    },
+    {
+     "texto": "empezó.",
+     "inicio": 66.204,
+     "fin": 66.804
+    }
+   ]
+  }
+ ],
+ "musica": "varnholt/musica-parte-3.mp3"
+}

@@ -1,0 +1,917 @@
+{
+ "voz": "varnholt/parte-1.mp3",
+ "inicioVoz": 0.35,
+ "escenas": [
+  {
+   "id": "cripta",
+   "palabras": [
+    {
+     "texto": "Si",
+     "inicio": 0.451,
+     "fin": 0.731
+    },
+    {
+     "texto": "oyes",
+     "inicio": 0.744,
+     "fin": 1.024
+    },
+    {
+     "texto": "esta",
+     "inicio": 1.037,
+     "fin": 1.229
+    },
+    {
+     "texto": "campana,",
+     "inicio": 1.241,
+     "fin": 1.764
+    },
+    {
+     "texto": "olvidas",
+     "inicio": 2.007,
+     "fin": 2.415
+    },
+    {
+     "texto": "a",
+     "inicio": 2.428,
+     "fin": 2.479
+    },
+    {
+     "texto": "quien",
+     "inicio": 2.491,
+     "fin": 2.683
+    },
+    {
+     "texto": "más",
+     "inicio": 2.695,
+     "fin": 2.899
+    },
+    {
+     "texto": "amas.",
+     "inicio": 2.912,
+     "fin": 3.422
+    },
+    {
+     "texto": "Estaba",
+     "inicio": 4.304,
+     "fin": 4.737
+    },
+    {
+     "texto": "encerrada",
+     "inicio": 4.75,
+     "fin": 5.26
+    },
+    {
+     "texto": "bajo",
+     "inicio": 5.273,
+     "fin": 5.554
+    },
+    {
+     "texto": "la",
+     "inicio": 5.566,
+     "fin": 5.656
+    },
+    {
+     "texto": "abadía",
+     "inicio": 5.668,
+     "fin": 6.013
+    },
+    {
+     "texto": "de",
+     "inicio": 6.026,
+     "fin": 6.102
+    },
+    {
+     "texto": "Varnholt.",
+     "inicio": 6.115,
+     "fin": 6.65
+    },
+    {
+     "texto": "Hasta",
+     "inicio": 7.53,
+     "fin": 7.887
+    },
+    {
+     "texto": "que",
+     "inicio": 7.9,
+     "fin": 8.015
+    },
+    {
+     "texto": "una",
+     "inicio": 8.028,
+     "fin": 8.193
+    },
+    {
+     "texto": "noche,",
+     "inicio": 8.206,
+     "fin": 8.627
+    },
+    {
+     "texto": "sonó",
+     "inicio": 8.844,
+     "fin": 9.086
+    },
+    {
+     "texto": "sola.",
+     "inicio": 9.099,
+     "fin": 9.596
+    }
+   ]
+  },
+  {
+   "id": "pueblo",
+   "palabras": [
+    {
+     "texto": "Y",
+     "inicio": 10.477,
+     "fin": 10.668
+    },
+    {
+     "texto": "quien",
+     "inicio": 10.681,
+     "fin": 10.872
+    },
+    {
+     "texto": "la",
+     "inicio": 10.885,
+     "fin": 10.961
+    },
+    {
+     "texto": "oyó,",
+     "inicio": 10.974,
+     "fin": 11.28
+    },
+    {
+     "texto": "olvidó",
+     "inicio": 11.535,
+     "fin": 11.867
+    },
+    {
+     "texto": "un",
+     "inicio": 11.88,
+     "fin": 11.982
+    },
+    {
+     "texto": "nombre.",
+     "inicio": 11.994,
+     "fin": 12.517
+    }
+   ]
+  },
+  {
+   "id": "casa",
+   "palabras": [
+    {
+     "texto": "Al",
+     "inicio": 13.397,
+     "fin": 13.614
+    },
+    {
+     "texto": "amanecer,",
+     "inicio": 13.627,
+     "fin": 14.188
+    },
+    {
+     "texto": "un",
+     "inicio": 14.482,
+     "fin": 14.571
+    },
+    {
+     "texto": "minero",
+     "inicio": 14.584,
+     "fin": 14.915
+    },
+    {
+     "texto": "volvió",
+     "inicio": 14.928,
+     "fin": 15.234
+    },
+    {
+     "texto": "a",
+     "inicio": 15.247,
+     "fin": 15.298
+    },
+    {
+     "texto": "casa,",
+     "inicio": 15.311,
+     "fin": 15.719
+    },
+    {
+     "texto": "y",
+     "inicio": 15.987,
+     "fin": 16.012
+    },
+    {
+     "texto": "no",
+     "inicio": 16.025,
+     "fin": 16.153
+    },
+    {
+     "texto": "supo",
+     "inicio": 16.165,
+     "fin": 16.446
+    },
+    {
+     "texto": "quién",
+     "inicio": 16.459,
+     "fin": 16.663
+    },
+    {
+     "texto": "era",
+     "inicio": 16.676,
+     "fin": 16.803
+    },
+    {
+     "texto": "la",
+     "inicio": 16.816,
+     "fin": 16.905
+    },
+    {
+     "texto": "niña",
+     "inicio": 16.918,
+     "fin": 17.199
+    },
+    {
+     "texto": "que",
+     "inicio": 17.211,
+     "fin": 17.313
+    },
+    {
+     "texto": "lo",
+     "inicio": 17.326,
+     "fin": 17.403
+    },
+    {
+     "texto": "abrazaba.",
+     "inicio": 17.415,
+     "fin": 18.066
+    }
+   ]
+  },
+  {
+   "id": "plaza",
+   "palabras": [
+    {
+     "texto": "En",
+     "inicio": 18.946,
+     "fin": 19.138
+    },
+    {
+     "texto": "la",
+     "inicio": 19.151,
+     "fin": 19.253
+    },
+    {
+     "texto": "plaza,",
+     "inicio": 19.265,
+     "fin": 19.648
+    },
+    {
+     "texto": "los",
+     "inicio": 19.929,
+     "fin": 20.056
+    },
+    {
+     "texto": "vecinos",
+     "inicio": 20.069,
+     "fin": 20.49
+    },
+    {
+     "texto": "se",
+     "inicio": 20.503,
+     "fin": 20.605
+    },
+    {
+     "texto": "miraban",
+     "inicio": 20.617,
+     "fin": 21.0
+    },
+    {
+     "texto": "como",
+     "inicio": 21.013,
+     "fin": 21.204
+    },
+    {
+     "texto": "extraños.",
+     "inicio": 21.217,
+     "fin": 21.957
+    }
+   ]
+  },
+  {
+   "id": "ysra",
+   "palabras": [
+    {
+     "texto": "Solo",
+     "inicio": 22.836,
+     "fin": 23.244
+    },
+    {
+     "texto": "Ysra",
+     "inicio": 23.257,
+     "fin": 23.512
+    },
+    {
+     "texto": "los",
+     "inicio": 23.525,
+     "fin": 23.665
+    },
+    {
+     "texto": "recordaba",
+     "inicio": 23.678,
+     "fin": 24.188
+    },
+    {
+     "texto": "a",
+     "inicio": 24.201,
+     "fin": 24.239
+    },
+    {
+     "texto": "todos.",
+     "inicio": 24.252,
+     "fin": 24.813
+    },
+    {
+     "texto": "Porque",
+     "inicio": 25.694,
+     "fin": 26.013
+    },
+    {
+     "texto": "Ysra",
+     "inicio": 26.026,
+     "fin": 26.293
+    },
+    {
+     "texto": "no",
+     "inicio": 26.306,
+     "fin": 26.446
+    },
+    {
+     "texto": "podía",
+     "inicio": 26.459,
+     "fin": 26.778
+    },
+    {
+     "texto": "oír.",
+     "inicio": 26.791,
+     "fin": 27.199
+    }
+   ]
+  },
+  {
+   "id": "calle",
+   "palabras": [
+    {
+     "texto": "Ysra",
+     "inicio": 28.079,
+     "fin": 28.513
+    },
+    {
+     "texto": "era",
+     "inicio": 28.526,
+     "fin": 28.666
+    },
+    {
+     "texto": "la",
+     "inicio": 28.679,
+     "fin": 28.768
+    },
+    {
+     "texto": "farolera.",
+     "inicio": 28.781,
+     "fin": 29.444
+    },
+    {
+     "texto": "Cada",
+     "inicio": 30.323,
+     "fin": 30.617
+    },
+    {
+     "texto": "noche",
+     "inicio": 30.63,
+     "fin": 30.936
+    },
+    {
+     "texto": "encendía",
+     "inicio": 30.948,
+     "fin": 31.408
+    },
+    {
+     "texto": "cuarenta",
+     "inicio": 31.42,
+     "fin": 31.816
+    },
+    {
+     "texto": "faroles,",
+     "inicio": 31.829,
+     "fin": 32.352
+    },
+    {
+     "texto": "uno",
+     "inicio": 32.568,
+     "fin": 32.721
+    },
+    {
+     "texto": "por",
+     "inicio": 32.734,
+     "fin": 32.887
+    },
+    {
+     "texto": "cada",
+     "inicio": 32.9,
+     "fin": 33.091
+    },
+    {
+     "texto": "familia.",
+     "inicio": 33.104,
+     "fin": 33.691
+    },
+    {
+     "texto": "Y",
+     "inicio": 34.571,
+     "fin": 34.737
+    },
+    {
+     "texto": "por",
+     "inicio": 34.75,
+     "fin": 34.916
+    },
+    {
+     "texto": "cada",
+     "inicio": 34.929,
+     "fin": 35.12
+    },
+    {
+     "texto": "nombre",
+     "inicio": 35.133,
+     "fin": 35.426
+    },
+    {
+     "texto": "olvidado,",
+     "inicio": 35.439,
+     "fin": 35.962
+    },
+    {
+     "texto": "un",
+     "inicio": 36.242,
+     "fin": 36.344
+    },
+    {
+     "texto": "farol",
+     "inicio": 36.357,
+     "fin": 36.689
+    },
+    {
+     "texto": "se",
+     "inicio": 36.702,
+     "fin": 36.804
+    },
+    {
+     "texto": "apagaba.",
+     "inicio": 36.816,
+     "fin": 37.48
+    }
+   ]
+  },
+  {
+   "id": "piedra",
+   "palabras": [
+    {
+     "texto": "Siguió",
+     "inicio": 38.359,
+     "fin": 38.831
+    },
+    {
+     "texto": "la",
+     "inicio": 38.844,
+     "fin": 38.933
+    },
+    {
+     "texto": "oscuridad",
+     "inicio": 38.946,
+     "fin": 39.443
+    },
+    {
+     "texto": "hasta",
+     "inicio": 39.456,
+     "fin": 39.673
+    },
+    {
+     "texto": "la",
+     "inicio": 39.686,
+     "fin": 39.762
+    },
+    {
+     "texto": "abadía.",
+     "inicio": 39.775,
+     "fin": 40.387
+    },
+    {
+     "texto": "Allí,",
+     "inicio": 41.267,
+     "fin": 41.778
+    },
+    {
+     "texto": "tallada",
+     "inicio": 42.045,
+     "fin": 42.415
+    },
+    {
+     "texto": "en",
+     "inicio": 42.428,
+     "fin": 42.492
+    },
+    {
+     "texto": "la",
+     "inicio": 42.505,
+     "fin": 42.632
+    },
+    {
+     "texto": "piedra,",
+     "inicio": 42.645,
+     "fin": 43.04
+    },
+    {
+     "texto": "encontró",
+     "inicio": 43.308,
+     "fin": 43.78
+    },
+    {
+     "texto": "una",
+     "inicio": 43.793,
+     "fin": 43.946
+    },
+    {
+     "texto": "advertencia:",
+     "inicio": 43.959,
+     "fin": 44.698
+    },
+    {
+     "texto": "no",
+     "inicio": 44.966,
+     "fin": 45.068
+    },
+    {
+     "texto": "la",
+     "inicio": 45.081,
+     "fin": 45.183
+    },
+    {
+     "texto": "encerramos",
+     "inicio": 45.196,
+     "fin": 45.783
+    },
+    {
+     "texto": "por",
+     "inicio": 45.795,
+     "fin": 45.961
+    },
+    {
+     "texto": "su",
+     "inicio": 45.974,
+     "fin": 46.063
+    },
+    {
+     "texto": "sonido.",
+     "inicio": 46.076,
+     "fin": 46.663
+    },
+    {
+     "texto": "La",
+     "inicio": 47.543,
+     "fin": 47.773
+    },
+    {
+     "texto": "encerramos",
+     "inicio": 47.786,
+     "fin": 48.372
+    },
+    {
+     "texto": "por",
+     "inicio": 48.385,
+     "fin": 48.551
+    },
+    {
+     "texto": "su",
+     "inicio": 48.564,
+     "fin": 48.704
+    },
+    {
+     "texto": "hambre.",
+     "inicio": 48.717,
+     "fin": 49.214
+    }
+   ]
+  },
+  {
+   "id": "valle",
+   "palabras": [
+    {
+     "texto": "La",
+     "inicio": 50.094,
+     "fin": 50.311
+    },
+    {
+     "texto": "campana",
+     "inicio": 50.324,
+     "fin": 50.783
+    },
+    {
+     "texto": "volvió",
+     "inicio": 50.796,
+     "fin": 51.115
+    },
+    {
+     "texto": "a",
+     "inicio": 51.128,
+     "fin": 51.166
+    },
+    {
+     "texto": "sonar.",
+     "inicio": 51.179,
+     "fin": 51.714
+    },
+    {
+     "texto": "Y",
+     "inicio": 52.594,
+     "fin": 52.76
+    },
+    {
+     "texto": "quedó",
+     "inicio": 52.772,
+     "fin": 53.015
+    },
+    {
+     "texto": "un",
+     "inicio": 53.028,
+     "fin": 53.168
+    },
+    {
+     "texto": "solo",
+     "inicio": 53.181,
+     "fin": 53.436
+    },
+    {
+     "texto": "farol",
+     "inicio": 53.448,
+     "fin": 53.755
+    },
+    {
+     "texto": "encendido:",
+     "inicio": 53.767,
+     "fin": 54.392
+    },
+    {
+     "texto": "el",
+     "inicio": 54.609,
+     "fin": 54.737
+    },
+    {
+     "texto": "suyo.",
+     "inicio": 54.75,
+     "fin": 55.285
+    }
+   ]
+  },
+  {
+   "id": "bajada",
+   "palabras": [
+    {
+     "texto": "Ysra",
+     "inicio": 56.166,
+     "fin": 56.523
+    },
+    {
+     "texto": "lo",
+     "inicio": 56.536,
+     "fin": 56.638
+    },
+    {
+     "texto": "colgó",
+     "inicio": 56.651,
+     "fin": 56.931
+    },
+    {
+     "texto": "de",
+     "inicio": 56.944,
+     "fin": 57.033
+    },
+    {
+     "texto": "su",
+     "inicio": 57.046,
+     "fin": 57.173
+    },
+    {
+     "texto": "vara,",
+     "inicio": 57.186,
+     "fin": 57.48
+    },
+    {
+     "texto": "y",
+     "inicio": 57.735,
+     "fin": 57.76
+    },
+    {
+     "texto": "bajó",
+     "inicio": 57.773,
+     "fin": 58.092
+    },
+    {
+     "texto": "a",
+     "inicio": 58.105,
+     "fin": 58.13
+    },
+    {
+     "texto": "la",
+     "inicio": 58.143,
+     "fin": 58.232
+    },
+    {
+     "texto": "mina.",
+     "inicio": 58.245,
+     "fin": 58.742
+    }
+   ]
+  },
+  {
+   "id": "boca",
+   "palabras": [
+    {
+     "texto": "Pero",
+     "inicio": 59.622,
+     "fin": 59.877
+    },
+    {
+     "texto": "abajo",
+     "inicio": 59.89,
+     "fin": 60.221
+    },
+    {
+     "texto": "no",
+     "inicio": 60.234,
+     "fin": 60.362
+    },
+    {
+     "texto": "había",
+     "inicio": 60.375,
+     "fin": 60.617
+    },
+    {
+     "texto": "una",
+     "inicio": 60.63,
+     "fin": 60.77
+    },
+    {
+     "texto": "campana.",
+     "inicio": 60.783,
+     "fin": 61.459
+    },
+    {
+     "texto": "Había",
+     "inicio": 62.339,
+     "fin": 62.734
+    },
+    {
+     "texto": "una",
+     "inicio": 62.747,
+     "fin": 62.913
+    },
+    {
+     "texto": "boca.",
+     "inicio": 62.925,
+     "fin": 63.385
+    }
+   ]
+  },
+  {
+   "id": "dientes",
+   "palabras": [
+    {
+     "texto": "Y",
+     "inicio": 64.265,
+     "fin": 64.418
+    },
+    {
+     "texto": "en",
+     "inicio": 64.431,
+     "fin": 64.559
+    },
+    {
+     "texto": "cada",
+     "inicio": 64.571,
+     "fin": 64.788
+    },
+    {
+     "texto": "diente,",
+     "inicio": 64.801,
+     "fin": 65.247
+    },
+    {
+     "texto": "un",
+     "inicio": 65.503,
+     "fin": 65.579
+    },
+    {
+     "texto": "nombre",
+     "inicio": 65.592,
+     "fin": 65.847
+    },
+    {
+     "texto": "del",
+     "inicio": 65.86,
+     "fin": 66.013
+    },
+    {
+     "texto": "pueblo.",
+     "inicio": 66.025,
+     "fin": 66.548
+    },
+    {
+     "texto": "El",
+     "inicio": 67.429,
+     "fin": 67.645
+    },
+    {
+     "texto": "último",
+     "inicio": 67.658,
+     "fin": 68.015
+    },
+    {
+     "texto": "se",
+     "inicio": 68.028,
+     "fin": 68.156
+    },
+    {
+     "texto": "estaba",
+     "inicio": 68.168,
+     "fin": 68.462
+    },
+    {
+     "texto": "escribiendo",
+     "inicio": 68.474,
+     "fin": 69.023
+    },
+    {
+     "texto": "solo.",
+     "inicio": 69.036,
+     "fin": 69.533
+    },
+    {
+     "texto": "Decía:",
+     "inicio": 70.413,
+     "fin": 70.962
+    },
+    {
+     "texto": "Ysra.",
+     "inicio": 71.217,
+     "fin": 71.689
+    }
+   ]
+  },
+  {
+   "id": "cierre",
+   "palabras": [
+    {
+     "texto": "¿Tú",
+     "inicio": 72.568,
+     "fin": 72.747
+    },
+    {
+     "texto": "bajarías?",
+     "inicio": 72.76,
+     "fin": 73.487
+    },
+    {
+     "texto": "Sígueme",
+     "inicio": 74.367,
+     "fin": 74.903
+    },
+    {
+     "texto": "para",
+     "inicio": 74.916,
+     "fin": 75.12
+    },
+    {
+     "texto": "ver",
+     "inicio": 75.133,
+     "fin": 75.298
+    },
+    {
+     "texto": "la",
+     "inicio": 75.311,
+     "fin": 75.426
+    },
+    {
+     "texto": "parte",
+     "inicio": 75.439,
+     "fin": 75.758
+    },
+    {
+     "texto": "dos.",
+     "inicio": 75.77,
+     "fin": 76.23
+    }
+   ]
+  }
+ ],
+ "musica": "varnholt/musica-parte-1.mp3"
+}

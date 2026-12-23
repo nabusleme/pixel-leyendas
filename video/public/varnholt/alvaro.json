@@ -1,0 +1,202 @@
+{
+ "voz": "varnholt/alvaro.mp3",
+ "inicioVoz": 0.7,
+ "palabras": [
+  {
+   "texto": "Bajo",
+   "inicio": 0.801,
+   "fin": 1.179
+  },
+  {
+   "texto": "la",
+   "inicio": 1.192,
+   "fin": 1.283
+  },
+  {
+   "texto": "abadía",
+   "inicio": 1.296,
+   "fin": 1.634
+  },
+  {
+   "texto": "de",
+   "inicio": 1.647,
+   "fin": 1.726
+  },
+  {
+   "texto": "Varnholt",
+   "inicio": 1.739,
+   "fin": 2.259
+  },
+  {
+   "texto": "hay",
+   "inicio": 2.272,
+   "fin": 2.403
+  },
+  {
+   "texto": "una",
+   "inicio": 2.416,
+   "fin": 2.559
+  },
+  {
+   "texto": "campana",
+   "inicio": 2.572,
+   "fin": 3.054
+  },
+  {
+   "texto": "que",
+   "inicio": 3.067,
+   "fin": 3.184
+  },
+  {
+   "texto": "nadie",
+   "inicio": 3.197,
+   "fin": 3.457
+  },
+  {
+   "texto": "debe",
+   "inicio": 3.47,
+   "fin": 3.692
+  },
+  {
+   "texto": "tocar.",
+   "inicio": 3.705,
+   "fin": 4.239
+  },
+  {
+   "texto": "Una",
+   "inicio": 5.138,
+   "fin": 5.438
+  },
+  {
+   "texto": "noche,",
+   "inicio": 5.451,
+   "fin": 5.88
+  },
+  {
+   "texto": "sonó",
+   "inicio": 6.115,
+   "fin": 6.362
+  },
+  {
+   "texto": "sola.",
+   "inicio": 6.375,
+   "fin": 6.831
+  },
+  {
+   "texto": "Y",
+   "inicio": 7.73,
+   "fin": 7.899
+  },
+  {
+   "texto": "quien",
+   "inicio": 7.913,
+   "fin": 8.108
+  },
+  {
+   "texto": "la",
+   "inicio": 8.121,
+   "fin": 8.199
+  },
+  {
+   "texto": "oyó,",
+   "inicio": 8.212,
+   "fin": 8.524
+  },
+  {
+   "texto": "olvidó",
+   "inicio": 8.785,
+   "fin": 9.123
+  },
+  {
+   "texto": "el",
+   "inicio": 9.136,
+   "fin": 9.228
+  },
+  {
+   "texto": "nombre",
+   "inicio": 9.241,
+   "fin": 9.527
+  },
+  {
+   "texto": "de",
+   "inicio": 9.54,
+   "fin": 9.657
+  },
+  {
+   "texto": "alguien",
+   "inicio": 9.67,
+   "fin": 9.944
+  },
+  {
+   "texto": "a",
+   "inicio": 9.957,
+   "fin": 10.009
+  },
+  {
+   "texto": "quien",
+   "inicio": 10.022,
+   "fin": 10.217
+  },
+  {
+   "texto": "amaba.",
+   "inicio": 10.23,
+   "fin": 10.764
+  },
+  {
+   "texto": "Solo",
+   "inicio": 11.661,
+   "fin": 12.078
+  },
+  {
+   "texto": "Ysra",
+   "inicio": 12.091,
+   "fin": 12.352
+  },
+  {
+   "texto": "los",
+   "inicio": 12.365,
+   "fin": 12.508
+  },
+  {
+   "texto": "recordaba",
+   "inicio": 12.521,
+   "fin": 13.042
+  },
+  {
+   "texto": "a",
+   "inicio": 13.055,
+   "fin": 13.094
+  },
+  {
+   "texto": "todos.",
+   "inicio": 13.107,
+   "fin": 13.68
+  },
+  {
+   "texto": "Porque",
+   "inicio": 14.579,
+   "fin": 14.905
+  },
+  {
+   "texto": "Ysra",
+   "inicio": 14.918,
+   "fin": 15.191
+  },
+  {
+   "texto": "no",
+   "inicio": 15.204,
+   "fin": 15.347
+  },
+  {
+   "texto": "podía",
+   "inicio": 15.36,
+   "fin": 15.686
+  },
+  {
+   "texto": "oír.",
+   "inicio": 15.699,
+   "fin": 16.116
+  }
+ ],
+ "musica": "varnholt/musica.mp3"
+}
