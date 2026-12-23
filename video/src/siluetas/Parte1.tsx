@@ -71,8 +71,8 @@ export const Parte1: React.FC<DatosParte> = (datos) => {
 export const PortadaVarnholt: React.FC<{ parte: number; lineas: string[]; fondo?: React.ReactNode }> = ({ parte, lineas, fondo = <EscenaBoca t={2.5} boca={1.2} /> }) => (
   <AbsoluteFill style={{ background: "#05040a" }}>
     <svg width={ANCHO} height={ALTO} viewBox={`0 0 ${ANCHO} ${ALTO}`}>{fondo}<Motas semilla={3} t={1} n={40} color="#ffb657" />
-      <defs><linearGradient id="pie" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#05030b" stopOpacity={0} /><stop offset="0.5" stopColor="#05030b" stopOpacity={0.9} /></linearGradient></defs><rect y={1000} width={ANCHO} height={920} fill="url(#pie)" /></svg>
-    <div style={{ position: "absolute", top: 1190, width: "100%", textAlign: "center", fontFamily, fontWeight: 700, lineHeight: 0.98, textShadow: "0 6px 30px #000, 0 3px 6px #000" }}>
+      <defs><linearGradient id="pie" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#05030b" stopOpacity={0} /><stop offset="0.5" stopColor="#05030b" stopOpacity={0.9} /></linearGradient></defs><rect y={900} width={ANCHO} height={1020} fill="url(#pie)" /></svg>
+    <div style={{ position: "absolute", top: 1085, width: "100%", textAlign: "center", fontFamily, fontWeight: 700, lineHeight: 0.98, textShadow: "0 6px 30px #000, 0 3px 6px #000" }}>
       {lineas.map((x, i) => <div key={x} style={{ fontSize: 138, color: i === lineas.length - 1 ? AMARILLO : "#fff" }}>{x}</div>)}
       <div style={{ display: "inline-block", marginTop: 34, padding: "10px 38px 16px", fontSize: 56, background: "#7c3aed", color: "#fff", textShadow: "none" }}>PARTE <span style={{ fontFamily: FUENTE, fontSize: 50 }}>{parte}</span></div>
     </div>
