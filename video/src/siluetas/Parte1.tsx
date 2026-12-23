@@ -2,7 +2,7 @@
 import React from "react";
 import { AbsoluteFill, Audio, Sequence, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import { FUENTE } from "../fuente";
-import { ALTO, AMARILLO, ANCHO, Corte, Motas, SUAVE, tramo } from "./comun";
+import { ALTO, AMARILLO, ANCHO, Corte, Motas, SUAVE, tramo, useMarco } from "./comun";
 import { EscenaBajada, EscenaBoca, EscenaCalle, EscenaCasa, EscenaCierre, EscenaDientes, EscenaPiedra, EscenaPlaza, EscenaValle, EscenaYsra } from "./escenasVarnholt";
 import { EscenaCripta, EscenaPueblo, fontFamily, limpia, Palabra, Texto, volumenMusica } from "./Varnholt";
 
@@ -13,7 +13,7 @@ const CLAVES = ["campana", "olvidas", "sola", "olvidó", "niña", "extraños", "
 
 export const Parte1: React.FC<DatosParte> = (datos) => {
   const { escenas, voz, inicioVoz, musica } = datos;
-  const { fps } = useVideoConfig(), t = useCurrentFrame() / fps, seg = (s: number) => Math.round(s * fps), fin = finParte(datos);
+  const { fps } = useVideoConfig(), m = useMarco(), t = useCurrentFrame() / fps, seg = (s: number) => Math.round(s * fps), fin = finParte(datos);
   const inicios = escenas.map((e, i) => (i ? e.palabras[0].inicio - 0.28 : 0));
   const ini = (id: string) => inicios[escenas.findIndex((e) => e.id === id)];
   /** momento en que se dice una palabra de una escena (absoluto) */
@@ -44,16 +44,16 @@ export const Parte1: React.FC<DatosParte> = (datos) => {
   const efecto = (archivo: string, en: number, v: number) => <Sequence key={archivo + en} from={seg(en)}><Audio src={staticFile(`varnholt/${archivo}.wav`)} volume={v} /></Sequence>;
   return (
     <AbsoluteFill style={{ background: "#05040a" }}>
-      <svg width={ANCHO} height={ALTO} viewBox={`0 0 ${ANCHO} ${ALTO}`}>
+      <svg width={ANCHO} height={ALTO} viewBox={`${m.x} ${m.y} ${m.w} ${m.h}`}>
         {dibujo()}
         <defs><radialGradient id="vin" cx="0.5" cy="0.52" r="0.72"><stop offset="0.55" stopColor="#000" stopOpacity={0} /><stop offset="1" stopColor="#000" stopOpacity={0.72} /></radialGradient>
           <linearGradient id="techo" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#030208" stopOpacity={0.8} /><stop offset="0.7" stopColor="#030208" stopOpacity={0.45} /><stop offset="1" stopColor="#030208" stopOpacity={0} /></linearGradient></defs>
-        <rect width={ANCHO} height={ALTO} fill="url(#vin)" />{id !== "cierre" && <rect width={ANCHO} height={640} fill="url(#techo)" />}
-        <rect width={ANCHO} height={ALTO} fill="#efe4ff" opacity={[0, abs("cripta", "sola"), sonar, boca].reduce((s, m) => s + (t >= m ? 0.55 * (1 - tramo(t, m, m + 0.3)) : 0), 0)} />
+        <rect x={m.x} y={m.y} width={m.w} height={m.h} fill="url(#vin)" />{id !== "cierre" && <rect x={m.x} y={m.y} width={m.w} height={640 - m.y} fill="url(#techo)" />}
+        <rect x={m.x} y={m.y} width={m.w} height={m.h} fill="#efe4ff" opacity={[0, abs("cripta", "sola"), sonar, boca].reduce((s, m) => s + (t >= m ? 0.55 * (1 - tramo(t, m, m + 0.3)) : 0), 0)} />
         {inicios.slice(1).map((x, i) => <Corte key={i} t={t - x} semilla={21 + i * 13} />)}
-        <rect width={ANCHO} height={ALTO} fill="#05040a" opacity={tramo(t, fin - 0.3, fin, SUAVE)} />
+        <rect x={m.x} y={m.y} width={m.w} height={m.h} fill="#05040a" opacity={tramo(t, fin - 0.3, fin, SUAVE)} />
       </svg>
-      <div style={{ position: "absolute", top: 196, width: "100%", textAlign: "center", fontFamily, fontWeight: 700, fontSize: 35, letterSpacing: 2, color: "#cfc6e6", textShadow: "0 2px 8px #000" }}>LA CAMPANA DE VARNHOLT <span style={{ color: AMARILLO, fontFamily: FUENTE, fontSize: 28 }}>· 1/3</span></div>
+      <div style={{ position: "absolute", top: m.x ? 318 : 196, width: "100%", textAlign: "center", fontFamily, fontWeight: 700, fontSize: 35, letterSpacing: 2, color: "#cfc6e6", textShadow: "0 2px 8px #000" }}>LA CAMPANA DE VARNHOLT <span style={{ color: AMARILLO, fontFamily: FUENTE, fontSize: 28 }}>· 1/3</span></div>
       <Texto t={t} palabras={conTexto} claves={CLAVES} />
 
       <Sequence from={seg(inicioVoz)}><Audio src={staticFile(voz)} /></Sequence>

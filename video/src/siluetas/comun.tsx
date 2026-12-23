@@ -11,6 +11,10 @@ export const ALTO = 1920;
 export const AMARILLO = "#facc15";
 export const VIOLETA = "#a855f7";
 
+/** Versión con margen (Instagram): la cámara se aleja para que ni un celular alargado ni un iPad corten nada importante. */
+export const Holgado = React.createContext(false);
+export const useMarco = () => (React.useContext(Holgado) ? { x: -135, y: -240, w: 1350, h: 2400 } : { x: 0, y: 0, w: ANCHO, h: ALTO });
+
 const FRENA = Easing.out(Easing.cubic);
 export const SUAVE = Easing.inOut(Easing.cubic);
 export const REBOTA = Easing.out(Easing.back(1.7));
@@ -86,10 +90,10 @@ export const Niebla: React.FC<{ id: string; t: number; y: number; color: string;
 
 /** Motas cuadradas que flotan. */
 export const Motas: React.FC<{ semilla: number; t: number; n: number; color: string; vy?: number }> = ({ semilla, t, n, color, vy = -45 }) => {
-  const r = azar(semilla);
+  const r = azar(semilla), m = useMarco();
   return <>{Array.from({ length: n }, (_, i) => {
-    const x0 = r() * ANCHO, y0 = r() * ALTO, v = 0.5 + r(), lado = 3 + r() * 7, fase = r() * 6;
-    const y = (((y0 + vy * v * t) % ALTO) + ALTO) % ALTO;
+    const x0 = m.x + r() * m.w, y0 = r() * m.h, v = 0.5 + r(), lado = 3 + r() * 7, fase = r() * 6;
+    const y = m.y + (((y0 + vy * v * t) % m.h) + m.h) % m.h;
     return <rect key={i} x={x0 + Math.sin(t * v + fase) * 26} y={y} width={lado} height={lado} fill={color} opacity={0.25 + 0.55 * Math.abs(Math.sin(t * 1.4 + fase))} />;
   })}</>;
 };
@@ -118,11 +122,12 @@ export const Onda: React.FC<{ t: number; x: number; y: number; color: string; al
 
 /** Cambio de escena: la pantalla se cubre de píxeles y se destapa. t = segundos respecto del corte. */
 export const Corte: React.FC<{ t: number; semilla: number }> = ({ t, semilla }) => {
+  const m = useMarco();
   if (Math.abs(t) > 0.32) return null;
-  const r = azar(semilla), lado = 90, cubre = 1 - Math.abs(t) / 0.32;
+  const r = azar(semilla), lado = m.w / 12, cubre = 1 - Math.abs(t) / 0.32;
   return <>{Array.from({ length: 12 * 22 }, (_, i) => {
     const s = Math.max(0, Math.min(1, (cubre * 1.7 - r() * 0.7) * 1.3)), c = r() > 0.93 ? VIOLETA : "#0b0716";
-    const X = (i % 12) * lado, Y = Math.floor(i / 12) * lado;
+    const X = m.x + (i % 12) * lado, Y = m.y + Math.floor(i / 12) * lado;
     return s > 0 ? <rect key={i} x={X + (lado / 2) * (1 - s) - 1} y={Y + (lado / 2) * (1 - s) - 1} width={lado * s + 2} height={lado * s + 2} fill={c} /> : null;
   })}</>;
 };

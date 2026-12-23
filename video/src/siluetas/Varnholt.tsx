@@ -3,7 +3,7 @@ import React from "react";
 import { AbsoluteFill, Audio, Easing, Sequence, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import { loadFont } from "@remotion/google-fonts/Almendra";
 import { azar } from "../tres/comun";
-import { ALTO, AMARILLO, ANCHO, Brillo, Capa, Cielo, Corte, Estallido, mezcla, Motas, Niebla, Onda, REBOTA, Silueta, SUAVE, tramo, VIOLETA } from "./comun";
+import { ALTO, AMARILLO, ANCHO, Brillo, Capa, Cielo, Corte, Estallido, mezcla, Motas, Niebla, Onda, REBOTA, Silueta, SUAVE, tramo, useMarco, VIOLETA } from "./comun";
 import { Campana, Criatura, Vecino, Ysra } from "./figuras";
 
 export const { fontFamily } = loadFont("normal", { weights: ["700"], subsets: ["latin", "latin-ext"] });
@@ -148,6 +148,7 @@ const EscenaMina: React.FC<{ t: number; porque: number; oir: number }> = ({ t, p
 
 /** Frases cortas arriba: gris lo dicho, blanca la palabra actual, amarilla la clave con subrayado de píxeles. */
 export const Texto: React.FC<{ t: number; palabras: Palabra[]; claves?: string[] }> = ({ t, palabras, claves = CLAVES }) => {
+  const lejos = useMarco().x < 0;
   const frases: Palabra[][] = [[]];
   palabras.forEach((p, n) => {
     const f = frases[frases.length - 1];
@@ -158,7 +159,7 @@ export const Texto: React.FC<{ t: number; palabras: Palabra[]; claves?: string[]
   if (i < 0) return null;
   const f = llenas[i], sale = 1 - tramo(t, f[f.length - 1].fin + 0.5, f[f.length - 1].fin + 0.7, SUAVE);
   return (
-    <div style={{ position: "absolute", top: 262, left: 90, right: 90, display: "flex", flexWrap: "wrap", justifyContent: "center", columnGap: 22, rowGap: 6, fontFamily, fontWeight: 700, fontSize: 86, lineHeight: 1.12, opacity: sale, textShadow: "0 4px 26px rgba(0,0,0,.95), 0 2px 5px rgba(0,0,0,.9)" }}>
+    <div style={{ position: "absolute", top: lejos ? 374 : 262, left: lejos ? 135 : 90, right: lejos ? 135 : 90, display: "flex", flexWrap: "wrap", justifyContent: "center", columnGap: 22, rowGap: 6, fontFamily, fontWeight: 700, fontSize: lejos ? 78 : 86, lineHeight: 1.12, opacity: sale, textShadow: "0 4px 26px rgba(0,0,0,.95), 0 2px 5px rgba(0,0,0,.9)" }}>
       {f.map((p, k) => {
         const e = tramo(t, p.inicio - 0.06, p.inicio + 0.16, REBOTA), activa = t < (f[k + 1]?.inicio ?? 1e9), clave = claves.includes(limpia(p.texto));
         return (

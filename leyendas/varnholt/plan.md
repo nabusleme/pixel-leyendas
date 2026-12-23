@@ -19,3 +19,7 @@ Reglas de cada parte: gancho hablado y escrito antes del segundo 2; una vuelta n
 - Nadie la recuerda: la madre pone un plato de más sin saber para quién.
 - Gancho a la próxima leyenda: una campana en una torre junto al mar, en otro pueblo, con otra criatura de ojos rojos.
 - Voz de la madre: Elvira (es-ES), aprobada por el usuario. Se marca en el guion con <madre>...</madre>.
+
+## Versión con margen (Instagram y TikTok)
+- Las composiciones `VarnholtParteNMargen` alejan la cámara: Instagram agranda el video y cortaba los textos.
+- Revisar cada parte con `video/scripts/hoja_recorte.sh` (verde: celular alargado; rojo: iPad) antes de renderizar.

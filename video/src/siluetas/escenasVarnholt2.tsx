@@ -223,10 +223,10 @@ export const EscenaCadenas: React.FC<{ t: number; rotas: number; llave: number }
       <Cielo id="x0" arriba="#05040b" medio="#22143a" abajo="#06050c" />
       <Brillo id="xb" x={300} y={1050} r={800} color="#c8702a" op={0.6} />
       <g transform={`translate(540 1060) scale(${zoom}) translate(-540 -1060)`}>
-        <Silueta id="cad2" luz="#a65cf0" dx={6} dy={8}>{[90, 950].map((x) => Array.from({ length: 26 }, (_, i) => eslabon(x + Math.sin(t + i * 0.2) * 5, -200 + i * 92, i, i % 2 ? 14 : -10)))}</Silueta>
+        <Silueta id="cad2" luz="#a65cf0" dx={6} dy={8}>{[90, 950].map((x) => Array.from({ length: 30 }, (_, i) => eslabon(x + Math.sin(t + i * 0.2) * 5, -384 + i * 92, i, i % 2 ? 14 : -10)))}</Silueta>
         <g transform={`rotate(${g} 540 300)`}>
           <Silueta id="cad1" luz="#ffb547" dx={11} dy={7} humo="#4a3a52">
-            {Array.from({ length: 9 }, (_, i) => eslabon(540, -60 + i * 88, i, i % 2 ? 9 : -7))}
+            {Array.from({ length: 15 }, (_, k) => k - 6).map((i) => eslabon(540, -60 + i * 88, i, i % 2 ? 9 : -7))}
             {/* candado con el arco abierto y girado */}
             <path d="M400 985 V850 C400 640 680 640 680 850 V905" fill="none" stroke="#1b1426" strokeWidth={50} strokeLinecap="round" transform="rotate(-13 400 985)" />
             <path d="M350 980 H730 C750 980 760 990 760 1010 V1270 C760 1330 700 1350 540 1350 C380 1350 320 1330 320 1270 V1010 C320 990 330 980 350 980 Z" fill="#1b1426" />
@@ -252,11 +252,11 @@ export const EscenaHuida: React.FC<{ t: number; boca: number; dura: number }> = 
       <Cielo id="h0" arriba="#0b1230" medio="#22103e" abajo="#5a1f9e" />
       <Brillo id="hb" x={540} y={1850} r={1100} color="#a23bff" op={0.5 + 0.5 * b} />
       <g transform={`translate(0 ${((sube * 0.5) % 420) - 420})`}>{Array.from({ length: 8 }, (_, i) => <path key={i} d={`M190 ${i * 420} H890 M250 ${i * 420} L830 ${i * 420 + 420}`} stroke="#150f1e" strokeWidth={20} />)}</g>
-      <g transform={`translate(0 ${(sube % 640) - 640})`}><Silueta id="pared2" luz="#a65cf0" dx={6} dy={-8} humo="#2b1f33">{[0, 1, 2, 3, 4].map((i) => <path key={i} transform={`translate(0 ${i * 640})`} d="M-60 0 L170 0 L120 130 L186 300 L128 480 L170 640 L-60 640 Z M1140 0 L910 0 L968 160 L900 330 L960 500 L910 640 L1140 640 Z M110 60 H230 V110 H110 Z M860 380 H980 V430 H860 Z" fill="#0b0711" />)}</Silueta></g>
+      <g transform={`translate(0 ${(sube % 640) - 640})`}><Silueta id="pared2" luz="#a65cf0" dx={6} dy={-8} humo="#2b1f33">{[0, 1, 2, 3, 4].map((i) => <path key={i} transform={`translate(0 ${i * 640})`} d="M-300 0 L170 0 L120 130 L186 300 L128 480 L170 640 V648 H-300 Z M1400 0 L910 0 L968 160 L900 330 L960 500 L910 640 V648 H1400 Z M110 60 H230 V110 H110 Z M860 380 H980 V430 H860 Z" fill="#0b0711" />)}</Silueta></g>
       {/* rayas de velocidad en píxeles */}
       {Array.from({ length: 22 }, (_, i) => { const r = azar(i + 300), x = 200 + r() * 680, y = ((r() * 2200 + sube * 1.5) % 2200) - 140; return <rect key={i} x={x} y={y} width={7} height={50 + 130 * tramo(t, 0.3, dura)} fill="#d9b8ff" opacity={0.3} />; })}
       <g transform={`translate(${Math.sin(t * 47) * tr} ${Math.cos(t * 41) * tr - 60 * tramo(t, 0, dura, SUAVE)}) rotate(${Math.sin(t * 3.4) * 2} 540 -300)`}>
-        <path d="M330 -60 V1330 M860 -60 V1330" stroke="#3a2d48" strokeWidth={9} />
+        <path d="M330 -700 V1330 M860 -700 V1330" stroke="#3a2d48" strokeWidth={9} />
         <Silueta id="tabla2" luz="#d59bff" dx={0} dy={-7}><path d="M270 1330 H920 V1374 H270 Z M320 1290 H340 V1340 H320 Z M850 1290 H870 V1340 H850 Z" fill={NEGRO} /></Silueta>
         <g transform="translate(680 1334) scale(0.62)"><Ysra t={t * 1.6} luz="#ffb547" luzAtras="#c77dff" /></g>
       </g>
@@ -264,7 +264,7 @@ export const EscenaHuida: React.FC<{ t: number; boca: number; dura: number }> = 
       <g transform={`translate(${Math.sin(t * 39) * tr} ${720 * (1 - b) - muerde})`}>
         <Silueta id="mand" luz="#e2b0ff" dx={0} dy={12} humo="#4a2a78">
           {[60, 220, 380, 540, 700, 860, 1020].map((x, i) => { const y = 1880 - Math.abs(i - 3) * 62, h = 330 - Math.abs(i - 3) * 26; return <path key={x} d={`M${x - 88} ${y + 260} C${x - 70} ${y - h * 0.5} ${x - 24} ${y - h * 0.9} ${x} ${y - h} C${x + 24} ${y - h * 0.9} ${x + 70} ${y - h * 0.5} ${x + 88} ${y + 260} Z`} fill="#160d26" />; })}
-          <path d="M-60 1740 C180 1880 420 1930 540 1930 C660 1930 900 1880 1140 1740 V2700 H-60 Z" fill="#120a20" />
+          <path d="M-300 1600 L-60 1740 C180 1880 420 1930 540 1930 C660 1930 900 1880 1140 1740 L1400 1600 V2700 H-300 Z" fill="#120a20" />
         </Silueta>
       </g>
       <Motas semilla={79} t={t} n={56} color="#e2b8ff" vy={520} />

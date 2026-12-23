@@ -42,8 +42,8 @@ export const EscenaCasa: React.FC<{ t: number; supo: number }> = ({ t, supo }) =
         <Silueta id="repisa" luz={luz} dx={7} dy={7}><path d="M900 900 H1120 V922 H900 Z M930 900 V836 C930 822 990 822 990 836 V900 Z M1010 900 L1018 850 H1064 L1072 900 Z" fill={NEGRO} /></Silueta>
       </Capa>
       <Capa prof={1} zoom={zoom}>
-        <path d="M-300 1555 H1380 V2400 H-300 Z" fill="#0a070d" /><path d="M300 1560 L780 1560 L960 1960 L120 1960 Z" fill={luz} opacity={0.16} />
-        <Silueta id="mesa" luz={luz} dx={-7} dy={8}><path d="M-60 1500 H190 V1530 H160 L176 1760 H146 L128 1530 H-60 Z" fill={NEGRO} /></Silueta>
+        <path d="M-300 1555 H1380 V2400 H-300 Z" fill="#0a070d" /><path d="M300 1560 L780 1560 L1158 2400 L-78 2400 Z" fill={luz} opacity={0.16} />
+        <Silueta id="mesa" luz={luz} dx={-7} dy={8}><path d="M-300 1500 H190 V1530 H160 L176 1760 H146 L128 1530 H-300 Z" fill={NEGRO} /></Silueta>
         <g transform="translate(585 1640) scale(1.2)"><Vecino id="papa" tipo="minero" t={t} luz={luz} cabeza={-9 + 20 * f} /></g>
         <g transform={`translate(${250 + 215 * corre} ${1650 - Math.abs(Math.sin(corre * 9)) * 26}) scale(1.2)`}><Vecino id="hija" tipo="nina" t={t} luz={luz} cabeza={12 * (1 - f) + 4} /></g>
         <Nombre semilla={14} x={440} y={1180} color="#ffd76a" va={f} op={tramo(t, 1.3, 1.7)} />
@@ -213,14 +213,14 @@ export const EscenaBajada: React.FC<{ t: number; dura: number }> = ({ t, dura })
     <>
       <Cielo id="j1" arriba="#05040a" medio={mezcla(v, "#17110f", "#220c40")} abajo={mezcla(v, "#0a070d", "#4a1a86")} />
       <Brillo id="jb" x={540} y={2050} r={1100} color="#9a3ff0" op={v} />
-      <g transform={`translate(0 ${-(baja * 0.5) % 420})`}>{Array.from({ length: 7 }, (_, i) => <path key={i} d={`M190 ${i * 420} H890 M250 ${i * 420} L830 ${i * 420 + 420}`} stroke="#150f1e" strokeWidth={20} />)}</g>
+      <g transform={`translate(0 ${(-(baja * 0.5) % 420) - 420})`}>{Array.from({ length: 8 }, (_, i) => <path key={i} d={`M190 ${i * 420} H890 M250 ${i * 420} L830 ${i * 420 + 420}`} stroke="#150f1e" strokeWidth={20} />)}</g>
       <g transform={`translate(0 ${-baja % 640})`}>
         <Silueta id="pared" luz={mezcla(v, "#c67a35", "#a65cf0")} dx={6} dy={-8} humo="#2b1f33">
-          {[0, 1, 2, 3, 4].map((i) => <path key={i} transform={`translate(0 ${i * 640})`} d="M-60 0 L170 0 L120 130 L186 300 L128 480 L170 640 L-60 640 Z M1140 0 L910 0 L968 160 L900 330 L960 500 L910 640 L1140 640 Z M110 60 H230 V110 H110 Z M860 380 H980 V430 H860 Z" fill="#0b0711" />)}
+          {[-1, 0, 1, 2, 3, 4].map((i) => <path key={i} transform={`translate(0 ${i * 640})`} d="M-300 0 L170 0 L120 130 L186 300 L128 480 L170 640 V648 H-300 Z M1400 0 L910 0 L968 160 L900 330 L960 500 L910 640 V648 H1400 Z M110 60 H230 V110 H110 Z M860 380 H980 V430 H860 Z" fill="#0b0711" />)}
         </Silueta>
       </g>
       <g transform={`translate(${Math.sin(t * 2.1) * 9} ${Math.sin(t * 1.4) * 12}) rotate(${Math.sin(t * 1.7) * 1.1} 540 -300)`}>
-        <path d="M330 -60 V1480 M860 -60 V1480" stroke="#2a2033" strokeWidth={9} />
+        <path d="M330 -700 V1480 M860 -700 V1480" stroke="#2a2033" strokeWidth={9} />
         <Silueta id="tabla" luz="#ffb547" dx={0} dy={7}><path d="M270 1480 H920 V1524 H270 Z M320 1440 H340 V1490 H320 Z M850 1440 H870 V1490 H850 Z" fill={NEGRO} /></Silueta>
         <g transform="translate(680 1484) scale(0.66)"><Ysra t={t} luz="#ffb547" luzAtras="#a65cf0" /></g>
       </g>
@@ -299,7 +299,7 @@ export const EscenaCierre: React.FC<{ t: number; sigueme: number; siguiente: num
         <path d="M-300 1580 C200 1540 800 1550 1380 1590 L1380 2400 L-300 2400 Z" fill="#050309" />
         <g transform="translate(690 1640) scale(0.42)"><Ysra t={t} luz="#ffb547" luzAtras="#8d4fd0" /></g>
       </Capa>}
-      <defs><linearGradient id="zt" x1="0" y1="0" x2="0" y2="1"><stop offset="0.5" stopColor="#04030a" stopOpacity={0.7} /><stop offset="1" stopColor="#04030a" stopOpacity={0} /></linearGradient></defs><rect width={ANCHO} height={1000} fill="url(#zt)" />
+      <defs><linearGradient id="zt" x1="0" y1="0" x2="0" y2="1"><stop offset="0.5" stopColor="#04030a" stopOpacity={0.7} /><stop offset="1" stopColor="#04030a" stopOpacity={0} /></linearGradient></defs><rect x={-300} width={ANCHO + 600} height={1000} fill="url(#zt)" />
       <g fontFamily={fuente} fontWeight={700} textAnchor="middle">
         <text x={540} y={590} fontSize={tam}>{palabra.split("").map((c, i) => <tspan key={i} fill="#fff" fillOpacity={tramo(t, 0.05 + i * 0.06, 0.3 + i * 0.06)}>{c}</tspan>)}</text>
         <g transform={`translate(540 720) scale(${s})`} opacity={Math.min(1, s)}><rect x={-300} y={-62} width={600} height={104} fill={AMARILLO} /><rect x={-316} y={-46} width={16} height={72} fill={AMARILLO} /><rect x={300} y={-46} width={16} height={72} fill={AMARILLO} /><text y={16} fontSize={62} fill="#150b26">{boton ?? <>SÍGUEME · PARTE <tspan fontFamily={FUENTE} fontSize={54}>{siguiente}</tspan></>}</text></g>
